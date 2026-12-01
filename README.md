@@ -1,4 +1,4 @@
-# PMSM Calibration Workflow Project (Video 2 Artifacts)
+# PMSM Calibration Workflow Project (Video 3 Artifacts)
 *Built using MATLAB R2026a, Copyright 2026 The MathWorks, Inc.*
 
 ## Executive Summary
